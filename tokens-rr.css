@@ -1,0 +1,14 @@
+/* Reason & Resolution — B&W Outlined Edition (minimal) */
+:root {
+  /* Ink & Paper */
+  --paper:#0E0E10;     /* app canvas (dark) */
+  --ink:#FFFFFF;       /* primary stroke/text */
+  --ink-2:#9F9F9F;     /* secondary hairlines */
+  --ink-3:#6C6C6C;     /* muted helpers */
+
+  /* Accent (can be swapped) */
+  --accent:#59D2C8;
+
+  /* Optional: numeric mono for HUD */
+  --font-mono:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+}

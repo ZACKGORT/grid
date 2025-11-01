@@ -1,0 +1,22 @@
+/* Base layout + fallback grid */
+:root{
+  --bg: var(--paper, #0a0a0c);
+  --ink: var(--ink, #e9e9ef);
+  --hair: var(--ink-2, #ffffff25);
+  --accent: var(--accent, #93c5fd);
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.4 Inter, ui-sans-serif, system-ui, Segoe UI, Roboto, Helvetica, Arial}
+.header{position:fixed;inset:0 0 auto 0;display:flex;gap:12px;align-items:baseline;padding:14px 16px;border-bottom:1px solid var(--hair);background:linear-gradient(180deg,#0a0a0ccc,#0a0a0c66 40%,transparent);backdrop-filter:blur(6px);z-index:3}
+.header .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 6px color-mix(in oklab, var(--accent), transparent 80%)}
+.header h1{margin:0;font-size:18px}
+.canvas-wrap{position:absolute;inset:0}
+.hud{position:fixed;inset:auto 12px 12px auto;display:flex;gap:8px;z-index:4}
+.hud button{appearance:none;border:1px solid var(--hair);background:transparent;color:var(--ink);padding:8px 10px;border-radius:10px;cursor:pointer;font:inherit}
+.hud button:hover{transform:translateY(-1px)}
+.fallback-grid{position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.12;background-image:
+  repeating-linear-gradient(to right, currentColor 0 1px, transparent 1px 48px),
+  repeating-linear-gradient(to bottom, currentColor 0 1px, transparent 1px 48px);
+  color: var(--ink);
+}
